@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg"
+    tools:context=".RiwayatActivity">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Riwayat Foto"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/teks_utama"
+        android:gravity="start"
+        android:paddingStart="24dp"
+        android:paddingTop="32dp"
+        android:paddingBottom="4dp" />
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="8dp"
+        android:background="@color/divider" />
+
+    <!-- ListView -->
+    <ListView
+        android:id="@+id/lvRiwayat"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@color/divider"
+        android:dividerHeight="1dp"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:clipToPadding="false"
+        android:scrollbars="none" />
+
+    <!-- Tombol Kosongkan -->
+    <Button
+        android:id="@+id/btnKosongkan"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="24dp"
+        android:text="Kosongkan Database"
+        android:textSize="14sp"
+        android:textColor="#CF6679"
+        android:textStyle="bold"
+        android:backgroundTint="#1E1E1E"
+        android:stateListAnimator="@null" />
+
+</LinearLayout>
